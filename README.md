@@ -11,7 +11,7 @@ An AI-powered marketing analytics agent that connects to real GA4 e-commerce dat
 
 ## The Problem
 
-Marketing teams spend **`15-30+ minutes daily** manually checking dashboards, compiling reports, and trying to spot what changed. By the time a human notices a revenue drop or a campaign spike, the window to act on it has often passed.
+Marketing teams spend **15-30+ minutes daily** manually checking dashboards, compiling reports, and trying to spot what changed. By the time a human notices a revenue drop or a campaign spike, the window to act on it has often passed.
 
 ## The Solution
 

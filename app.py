@@ -23,6 +23,8 @@ from data_fetcher import fetch_daily_metrics, fetch_aggregated_daily
 from anomaly_detector import detect_anomalies, detect_channel_anomalies, summarize_anomalies
 from ai_analyzer import analyze_marketing_data, create_metrics_summary
 
+import utils.transport
+import utils.session
 # ============================================================
 # Page Config
 # ============================================================
